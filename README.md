@@ -23,7 +23,7 @@
  
 ## 3. Los datos
 | # | Tabla | Columnas | Descripcion | 
-|---|---|---|
+|---|---|---|---|
 | 1 |appointments.csv| appointment_id| Identifica cada cita y permite validar que los cruces no la dupliquen.| 
 | 2 |appointments.csv| status| citas atendidas y las inasistencias |
 | 3 |appointments.csv| specialty_id| permite relacionar cada cita con su especialidad.|
