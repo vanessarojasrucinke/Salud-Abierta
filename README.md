@@ -16,7 +16,7 @@
 |---|---|---|
 | H1 | Las inasistencias representan una proporción relevante de las citas en las que se esperaba la asistencia del paciente. | sql/01_tamano.sql |
 
-| H2 | Las inasistencias se concentran en determinadas franjas horarias y especialidades, lo que permite identificar dónde priorizar acciones operativas. | sql/02_donde.sql 
+| H2 | Las inasistencias se concentran en determinadas franjas horarias y especialidades, lo que permite identificar dónde priorizar acciones operativas. | sql/02_donde.sql |
 
 
 | H3 | Las inasistencias pueden representar un valor económico potencial para SaludAbierta, cuya magnitud se puede estimar a partir de los datos disponibles. | sql/03_cuanto_vale.sql |
